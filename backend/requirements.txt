@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+psycopg
+psycopg-binary
+python-dotenv
+temporalio
+requests

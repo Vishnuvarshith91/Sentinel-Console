@@ -1,0 +1,2 @@
+-- Table creation is handled directly by executing the DDL script:
+-- psql -U postgres -d order_supervisor -f sql/001_init.sql
